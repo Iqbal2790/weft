@@ -1,0 +1,17 @@
+name = "weft-gateway"
+main = "src/worker.ts"
+compatibility_date = "2026-01-01"
+
+# Recommended for atomic single-writer leases & wake lock deduplication:
+# [[durable_objects.bindings]]
+# name = "WEFT_COORDINATOR"
+# class_name = "WeftCoordinatorDO"
+#
+# [[migrations]]
+# tag = "v1"
+# new_sqlite_classes = ["WeftCoordinatorDO"]
+#
+# Alternative (eventually consistent KV):
+# [[kv_namespaces]]
+# binding = "WEFT_KV"
+# id = "<your-kv-namespace-id>"
